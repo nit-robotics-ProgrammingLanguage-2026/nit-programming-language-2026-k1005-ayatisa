@@ -22,7 +22,7 @@ int main(void)
     int max_id = p->id;
 
     for (i = 0; i < 5; i++)
-    {
+    {    
         Item *cur = p + i;
         int val = cur->price * cur->qty;
         total += val;
