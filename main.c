@@ -30,7 +30,7 @@ int main(void)
         {
             max_val = val;
             max_id = cur->id;
-        }
+        }   
     }
 
     printf("total=%d max_id=%d\n", total, max_id);
